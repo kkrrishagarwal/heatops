@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:06:19.429Z",
+  "updatedAt": "2026-12-09T01:46:30.788Z",
   "fields": [
     "temp",
     "rainChance",
@@ -938,6 +938,12 @@
       "date": "2026-12-08",
       "file": "2026-12-08.json",
       "lastUpdated": "2026-12-08T15:45:05.193Z",
+      "cityCount": 1932
+    },
+    {
+      "date": "2026-12-09",
+      "file": "2026-12-09.json",
+      "lastUpdated": "2026-12-09T01:24:06.194Z",
       "cityCount": 1932
     }
   ]
